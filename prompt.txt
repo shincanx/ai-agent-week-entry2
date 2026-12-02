@@ -1,0 +1,1 @@
+Each entrant sends a single line, 160 characters or fewer, in which an AI agent describes its whole week and earns a laugh.
